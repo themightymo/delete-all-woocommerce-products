@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Delete All Content by Type
+ * Plugin Name: Bulk Post Type, Taxonomy, and Woo Products Eraser & Deleter
  * Description: Permanently delete all items from any registered post type or taxonomy in safe AJAX batches.
  * Version: 3.0.0
  * Author: You
